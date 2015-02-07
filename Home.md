@@ -14,5 +14,11 @@ Let's say you want to get better at pull-ups.
 
 Counting is very simple to implement gamification of something that is otherwise to dull to keep doing or difficult to keep focused on improvement. Gamification has become such a buzzword recently because it works.
 
+You can make fitness as complex as anything. But often in life, if you can figure out some sensible constraints to live within, it can make you much more efficient and powerful.
+
+Start with 3 examples: a normal person, and old person, an athletic person.
+
+Practically every fitness scheme you've ever seen is merely a recipe to get you to do enough stuff in the training range to improve a test. Often the test is ambiguous or unspecified, but the test is there. You're supposed to get better (or at least not get worse, or at the very least slow the rate of getting worse) at some aspect of fitness that could, theoretically, be measured. Set/rep schemes are one way to motivate you to do enough work, but fundamentally, training an aspect of fitness is the same as any other deliberate practice: The more you do, if you're doing the right things, the better you get. Unless you overtrain, but most people don't have the discipline to overtrain.
+
 What gets measured gets done, said Peter Drucker. That quote contains both a point of great power and a warning. If you measure the wrong thing, that thing will be optimized. But the only reason that warning is so important is because measuring things is so powerful. What gets measured WILL get optimized.
 
