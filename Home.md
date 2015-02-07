@@ -41,3 +41,19 @@ Add pages for specific program templates: Older person maintaining strength, bas
 Any complex system of tracking will eventually be dropped. Tracking must be so simple that it couldn't be any simpler. It has to be so simple that if you stop for awhile, you remember still how it works. And tracking has to feature the single or handful of fitness factors to be improved.
 
 Not everything has to be tracked or should be tracked. Only the minimal set of fitness aspects that you want to maintain as the baseline or skeleton of your fitness. Tracking these, you can be confident of a minimal level of fitness or fitness progress. I don't need to track shooting a basketball. I deliberately practice my basketball shot because it's fun. Tracking is for those things you probably wouldn't do on your own, or maintain, or get better at, but that are still important.
+
+Let's you choose what's fun or important on a moment to moment basis. Prioritizes by using the awesome intuitional power of the brain to understand what's important and motivating in context.
+
+Using this method, I've been able to fully focus on work, including working lots of OT, and still make PRs, something I've never been able to do before. Not only that, but it's easy and stress free.
+
+Intermixing exercises becomes easier. You can do squats and bench press at the same time if equipment allows.
+
+You can stop a set at any time if you're counting reps.
+
+Fitness goals scale and up down according to time and motivation. Always know which beans are the most important from first to last.
+
+By cutting down the tracking to bare essentials, you're forced to confront what goals are important and whether you're putting in enough work to get better.
+
+Even if some other plan is theoretically more optimal, the law of diminishing returns says it's probably not by much.
+
+You can tell your son to get his beans in public and you aren't revealing anything embarrassing or private to bystanders. 
