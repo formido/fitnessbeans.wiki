@@ -38,3 +38,6 @@ What to do if you get sick or have to take a break for any other reason.
 
 Add pages for specific program templates: Older person maintaining strength, basic strength, strength + conditioning, athleticism, only squats, how to lose weight with counting?
 
+Any complex system of tracking will eventually be dropped. Tracking must be so simple that it couldn't be any simpler. It has to be so simple that if you stop for awhile, you remember still how it works. And tracking has to feature the single or handful of fitness factors to be improved.
+
+Not everything has to be tracked or should be tracked. Only the minimal set of fitness aspects that you want to maintain as the baseline or skeleton of your fitness. Tracking these, you can be confident of a minimal level of fitness or fitness progress. I don't need to track shooting a basketball. I deliberately practice my basketball shot because it's fun. Tracking is for those things you probably wouldn't do on your own, or maintain, or get better at, but that are still important.
