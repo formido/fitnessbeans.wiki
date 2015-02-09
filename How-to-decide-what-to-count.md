@@ -1,0 +1,1 @@
+Should I count reps or sets?
