@@ -14,7 +14,7 @@ Let's say you want to get better at pull-ups.
 
 Counting is very simple to implement gamification of something that is otherwise to dull to keep doing or difficult to keep focused on improvement. Gamification has become such a buzzword recently because it works.
 
-You can make fitness as complex as anything. But often in life, if you can figure out some sensible constraints to live within, it can make you much more efficient and powerful.
+You can make fitness as complex as anything. The number of measurements you could take to track your exercise program is virtually limitless, but unless you have Drago from Rocky 3's Soviet sport science team at your back, tracking too many things is impractical. But often in life, if you can figure out some sensible constraints to live within, it can make you much more efficient and powerful.
 
 Start with 3 examples: a normal person, and old person, an athletic person.
 
