@@ -7,10 +7,15 @@ You only need two things to get better at some aspect of fitness:
 
 Given those, tracking your fitness is as easy as counting.
 
-Let's say you want to get better at pull-ups. 
+Let's say you want to get better at pull-ups. One good way to fill out the above template then is:
 
 * Test: Max pull-ups in one set.
-* Exercise: A pull-up.
+* Action: One exercise, the pull-up.
+
+I call this test/action pair a bean. Tracking is so simple you can do it with a 99 cent paper pocket notepad. However, most of us have smart phones and you can download a counting app that will make things even a little nicer. I use one for the iPhone called Bean.
+
+Starting out, you do your test. Let's say you can do 3 pull-ups in one set. This is how your new bean looks.
+
 
 Counting is very simple to implement gamification of something that is otherwise to dull to keep doing or difficult to keep focused on improvement. Gamification has become such a buzzword recently because it works.
 
