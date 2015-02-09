@@ -57,3 +57,9 @@ By cutting down the tracking to bare essentials, you're forced to confront what 
 Even if some other plan is theoretically more optimal, the law of diminishing returns says it's probably not by much.
 
 You can tell your son to get his beans in public and you aren't revealing anything embarrassing or private to bystanders. 
+
+You can still use a rep/set scheme if you want, but use counting to track the main work.
+
+The fact that you can get beans at any time can inspire creative ways to get extra.
+
+If you aren't getting beans every day or aren't so excited that you're checking your beans and keeping it top of mind, you may need an aid to make sure you're getting beans regularly. This can be a simple calendar on the fridge in which you mark an X every day that you get beans.
