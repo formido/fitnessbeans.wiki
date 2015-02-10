@@ -20,7 +20,17 @@ Starting out, you do your test. Let's say you can do 3 pull-ups in one set. This
 
 The label has the exercise and your personal record (PR) for the fitness test, in this case 3 reps. The counter is set to 0 because you haven't gotten any beans yet. After setting the PR, you can start getting beans right away. Let's say you do 10 more reps in the work-out. Now your bean looks like this:
 
+[[tut_first_beans.png | height = 300px]]
 
+It doesn't matter if you do 1 at a time or 2 at a time or 2-1-4-3-3 or any other pattern you want. All that matters is that after each set, you tapped off however many you did in the counter. That's how much work you've made toward your next PR.
+
+In a couple days you workout again. You decide to try to test for a PR again. You can choose to PR whenever you want. If it's psychologically intimidating, there's no harm in waiting until you're sure you can pass. Alternatively, the worst thing that can happen in going for a PR is that you get some more beans. In this case, you get half-way up on a 4th pull-up, but don't make it. So you're still at 3 max reps in a set. You decide to do 7 more reps also, so including the 3 reps from the PR attempt, you're up to 20 beans.
+
+[[missed_pr.png | height = 300px]]
+
+A bean can refer to a test/action pair or it can refer to the action counts, e.g., a set or a rep or a workout. I like to call it something funny cos it's fun and also it's a little more precise in describing the concept it refers to.
+
+One nice thing is you don't feel as much anxiety about whether you're making progress toward your PR. You can always glance at your counter and see how much work you've put in, and barring very poor nutrition or illness, you know it's just a matter of getting enough beans before you PR again.
 
 Counting is very simple to implement gamification of something that is otherwise to dull to keep doing or difficult to keep focused on improvement. Gamification has become such a buzzword recently because it works.
 
