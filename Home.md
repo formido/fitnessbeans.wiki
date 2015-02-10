@@ -16,8 +16,23 @@ I call this test/action pair a bean. Tracking is so simple you can do it with a 
 
 Starting out, you do your test. Let's say you can do 3 pull-ups in one set. This is how your new bean looks.
 
+[[bean_tut_start.png | height = 300px]]
+
+The label has the exercise and your personal record (PR) for the fitness test, in this case 3 reps. The counter is set to 0 because you haven't gotten any beans yet. After setting the PR, you can start getting beans right away. Let's say you do 10 more reps in the work-out. Now your bean looks like this:
+
+
 
 Counting is very simple to implement gamification of something that is otherwise to dull to keep doing or difficult to keep focused on improvement. Gamification has become such a buzzword recently because it works.
+
+Counting takes the pressure off of sets. If you don't feel like getting 6 reps on every set, you don't have to. 
+
+You don't feel punished for not following a scheme.
+
+You get credit for every bit of progress you make toward a PR.
+
+Ironically, focusing on beans lets you focus on the deliberate practice of getting better at an exercise, rather than feeling bullied into following a rep/set scheme. It places the emphasis on a training session in a better place. 
+
+You feel in control as you develop a sense of how many beans it takes to PR and knowing that you've locked in the gains needed to PR
 
 You can make fitness as complex as anything. The number of measurements you could take to track your exercise program is virtually limitless, but unless you have Drago from Rocky 3's Soviet sport science team at your back, tracking too many things is impractical. But often in life, if you can figure out some sensible constraints to live within, it can make you much more efficient and powerful.
 
