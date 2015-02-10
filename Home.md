@@ -28,6 +28,12 @@ In a couple days you workout again. You decide to try to test for a PR again. Yo
 
 [[missed_pr.png | height = 300px]]
 
+In a couple days, you test your PR again. This time, you finish 4 pull-ups. Now your bean looks like this:
+
+[[pr.png | height = 300px]]
+
+Congratulations, you've just finished a cycle of bean counting. That's all there is to it, counting beans and making PRs. With this very simple structure, you can achieve pretty much any fitness goal you want.
+
 A bean can refer to a test/action pair or it can refer to the action counts, e.g., a set or a rep or a workout. I like to call it something funny cos it's fun and also it's a little more precise in describing the concept it refers to.
 
 One nice thing is you don't feel as much anxiety about whether you're making progress toward your PR. You can always glance at your counter and see how much work you've put in, and barring very poor nutrition or illness, you know it's just a matter of getting enough beans before you PR again.
@@ -43,6 +49,8 @@ You get credit for every bit of progress you make toward a PR.
 Ironically, focusing on beans lets you focus on the deliberate practice of getting better at an exercise, rather than feeling bullied into following a rep/set scheme. It places the emphasis on a training session in a better place. 
 
 You feel in control as you develop a sense of how many beans it takes to PR and knowing that you've locked in the gains needed to PR
+
+It incentivizes you to do more. More reps means making your PR sooner. Or, it means having time to gets beans with other exercises.
 
 You can make fitness as complex as anything. The number of measurements you could take to track your exercise program is virtually limitless, but unless you have Drago from Rocky 3's Soviet sport science team at your back, tracking too many things is impractical. But often in life, if you can figure out some sensible constraints to live within, it can make you much more efficient and powerful.
 
